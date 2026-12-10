@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Workshop</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <style>
+        dialog {
+            width: min(90%, 500px);
+            border: none;
+            border-radius: 12px;
+            padding: 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        dialog::backdrop {
+            background: rgba(0, 0, 0, 0.6);
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <main class="container py-5">
+        <header class="text-center mb-4">
+            <h1 class="display-5 fw-bold">Web Development Workshop</h1>
+            <p class="lead text-secondary">
+                Join us for a hands-on workshop covering the fundamentals
+                of modern web development. Learn how to build and style
+                websites using HTML, CSS, HTTP, and popular CSS frameworks.
+            </p>
+        </header>
+
+        <div class="alert alert-warning text-center fw-bold" role="alert">
+            Registration closes Friday.
+        </div>
+
+        <section class="mt-5">
+            <h2 class="h3 mb-4">Workshop Sessions</h2>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                <div class="col">
+                    <button type="button" class="card h-100 w-100 text-start shadow-sm"
+                        commandfor="html-dialog" command="show-modal">
+                        <div class="card-body">
+                            <h3 class="card-title h5">HTML Foundations</h3>
+                            <p class="card-text text-secondary">
+                                Learn the structure of webpages using HTML.
+                            </p>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="col">
+                    <button type="button" class="card h-100 w-100 text-start shadow-sm"
+                        commandfor="css-dialog" command="show-modal">
+                        <div class="card-body">
+                            <h3 class="card-title h5">CSS Styling</h3>
+                            <p class="card-text text-secondary">
+                                Learn how to style webpages with CSS.
+                            </p>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="col">
+                    <button type="button" class="card h-100 w-100 text-start shadow-sm"
+                        commandfor="http-dialog" command="show-modal">
+                        <div class="card-body">
+                            <h3 class="card-title h5">HTTP</h3>
+                            <p class="card-text text-secondary">
+                                Understand how browsers and web servers communicate.
+                            </p>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="col">
+                    <button type="button" class="card h-100 w-100 text-start shadow-sm"
+                        commandfor="bootstrap-dialog" command="show-modal">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Bootstrap</h3>
+                            <p class="card-text text-secondary">
+                                Build responsive pages using Bootstrap components and utilities.
+                            </p>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="col">
+                    <button type="button" class="card h-100 w-100 text-start shadow-sm"
+                        commandfor="tailwind-dialog" command="show-modal">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Tailwind</h3>
+                            <p class="card-text text-secondary">
+                                Create custom designs using Tailwind utility classes.
+                            </p>
+                        </div>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <dialog id="html-dialog">
+        <div class="p-4">
+            <h2 class="h4">HTML Foundations</h2>
+            <p>Learn the structure of webpages using HTML. This session covers elements, headings, paragraphs, links, images, and semantic page structure.</p>
+            <button class="btn btn-primary" commandfor="html-dialog" command="close">Close</button>
+        </div>
+    </dialog>
+
+    <dialog id="css-dialog">
+        <div class="p-4">
+            <h2 class="h4">CSS Styling</h2>
+            <p>Learn how to style webpages with CSS. This session covers colors, fonts, spacing, selectors, Flexbox, Grid, and responsive layouts.</p>
+            <button class="btn btn-primary" commandfor="css-dialog" command="close">Close</button>
+        </div>
+    </dialog>
+
+    <dialog id="http-dialog">
+        <div class="p-4">
+            <h2 class="h4">HTTP</h2>
+            <p>Understand how browsers and web servers communicate. This session introduces HTTP requests, responses, headers, status codes, and methods.</p>
+            <button class="btn btn-primary" commandfor="http-dialog" command="close">Close</button>
+        </div>
+    </dialog>
+
+    <dialog id="bootstrap-dialog">
+        <div class="p-4">
+            <h2 class="h4">Bootstrap</h2>
+            <p>Build responsive pages using Bootstrap components and utilities. Learn about its grid system, buttons, alerts, and pre-styled components.</p>
+            <button class="btn btn-primary" commandfor="bootstrap-dialog" command="close">Close</button>
+        </div>
+    </dialog>
+
+    <dialog id="tailwind-dialog">
+        <div class="p-4">
+            <h2 class="h4">Tailwind</h2>
+            <p>Create custom designs using Tailwind utility classes. Learn how to combine small styling classes to build layouts and reusable designs.</p>
+            <button class="btn btn-primary" commandfor="tailwind-dialog" command="close">Close</button>
+        </div>
+    </dialog>
+
+</body>
+</html>

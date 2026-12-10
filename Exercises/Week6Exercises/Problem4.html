@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problem 4</title>
+    <script src="Problem4.js" defer></script>
+</head>
+<body>
+    <h1>JavaScript Task Execution</h1>
+    <p>
+        Task 1 and Task 2 execute before the timeout tasks because
+        Promise callbacks are placed in the microtask queue. The browser
+        runs all pending microtasks before moving on to the next timer
+        task. The Promise callbacks continue running until both tasks
+        reach five. After that, the timeout tasks execute one at a time.
+    </p>
+</body>
+</html>

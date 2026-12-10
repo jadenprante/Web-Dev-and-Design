@@ -1,0 +1,41 @@
+body {
+    background-color: #f4f6f9;
+}
+
+h1 {
+    color: #243b55;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-header {
+    background-color: white;
+    padding: 16px;
+}
+
+.list-group-item {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list-group-item:hover {
+    background-color: #f0f4ff;
+}
+
+.game-title {
+    font-weight: bold;
+}
+
+.game-genre {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.delete-button {
+    cursor: pointer;
+}

@@ -1,0 +1,25 @@
+
+body {
+    background-color: #f4f6f9;
+}
+
+h1 {
+    color: #243b55;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-header {
+    background-color: white;
+}
+
+.game-details {
+    cursor: pointer;
+}
+
+.game-details:hover {
+    color: #0d6efd;
+}

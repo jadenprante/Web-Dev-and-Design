@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="Viewport" content=""width=device-width, intial-scale="1.0">
+        <title>Lab 2 - Student Forms</title>
+    </head>
+    <body>
+        <h1>Student Information Form</h1>
+        <form action="https://otapp-cstwebdev.azurewebsites.net" method="POST">
+        
+        <label for="StudentID">Student ID</label>
+        <input type="text" id="StudentID" name="StudentID" maxlength="9" 
+            placeholder="Enter your student ID" required>
+        <br><br>
+
+        <Label for="GraduationDate">Graduation Date:</Label>
+        <input type="date" id="GraduationDate" name="GraduationDate">
+        <br><br>
+
+        <label for="Name">Name:</label>
+        <input type="text" id="Name" name="Name" required>
+        <br><br>
+
+        <label for="EmailAddress">Email Address:</label>
+        <input type="email" id="EmailAddress" name="EmailAddress" required>
+        <br><br>
+
+        <label for="Age">Age:</label>
+        <input type="number" id="Age" name="Age"
+               min="0" max="999" step="1">
+        <br><br>
+
+        <label for="Hobby">Hobby:</label>
+        <input type="text" id="Hobby" name="Hobby">
+        <br><br>
+
+        <label for="UserType">User Type:</label>
+        <select id="UserType" name="UserType">
+            <option value="Student">Student</option>
+            <option value="Faculty/Staff">Faculty/Staff</option>
+        </select>
+        <br><br>
+
+        <label for="Band">Favorite Band:</label>
+        <input type="text" id="Band" name="Band">
+        <br><br>
+
+        <label for="Biography">Biography:</label>
+        <br><textarea id="Biography" name="Biography" rows="5" cols="40"></textarea>
+        <br>
+
+        <input type="hidden" name="SuperSecretText" value="">
+
+        <button type="submit">Submit</button>
+        </form>
+    </body>
+</html>
